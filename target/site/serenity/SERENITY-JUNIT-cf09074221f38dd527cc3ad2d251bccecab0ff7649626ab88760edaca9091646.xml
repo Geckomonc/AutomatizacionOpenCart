@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><testsuite errors="0" failures="2" name="User registration in OpenCart" skipped="0" tests="2" time="6.42" timestamp="2026-05-21 09:28:46"><testcase name="Register a new user account"><failure message="Expected condition failed: waiting for By.xpath: //a[@title='My Account'] to be present (tried for 5 second(s) with 100 milliseconds interval)&#10;Build info: version: '4.16.1', revision: '9b4c83354e'&#10;System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.18'&#10;Driver info: driver.version: unknown" type="net.thucydides.core.webdriver.exceptions.ElementShouldBePresentException">Expected condition failed: waiting for By.xpath: //a[@title='My Account'] to be present (tried for 5 second(s) with 100 milliseconds interval)
+Build info: version: '4.16.1', revision: '9b4c83354e'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.18'
+Driver info: driver.version: unknown</failure><system-err>Expected condition failed: waiting for By.xpath: //a[@title='My Account'] to be present (tried for 5 second(s) with 100 milliseconds interval)
+Build info: version: '4.16.1', revision: '9b4c83354e'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.18'
+Driver info: driver.version: unknown&#13;
+co.edu.udea.certificacion.taller.opencart.tasks.OpenTheRegistrationPage.performAs(OpenTheRegistrationPage.java:20)&#13;
+co.edu.udea.certificacion.taller.opencart.stepdefinitions.OpenCartRegisterStepDefinition.theUserOpensTheRegistrationPage(OpenCartRegisterStepDefinition.java:38)&#13;
+worker.org.gradle.process.internal.worker.GradleWorkerMain.run(GradleWorkerMain.java:69)&#13;
+worker.org.gradle.process.internal.worker.GradleWorkerMain.main(GradleWorkerMain.java:74)&#13;
+</system-err></testcase></testsuite>
